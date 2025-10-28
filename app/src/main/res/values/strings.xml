@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TRUTHAPPLOCAL</string>
+    <string name="accessibility_service_description">This service monitors chat messages in other apps to detect harmful content and protect your child.</string>
+</resources>
